@@ -1,19 +1,27 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite it as below."
+title: Public Transport Index (PTDex)
+message: >-
+  If you use this dataset, please cite it using the metadata
+  from this file.
+type: dataset
+authors:
+  - given-names: randy
+repository-code: 'https://github.com/ry4000/ptdex/tree/main'
+url: 'https://github.com/ry4000/ptdex/'
 abstract: >-
   A publicly-accessible public transport repository that
-  provides basic/publicly available information about
-  public transport cards from around the world.
-authors:
-- given-names: "randy"
-date-released: 2025-06-18
+  provides basic/publicly available information about public
+  transport cards from around the world.
 keywords:
   - Public Transport
   - Radio Frequency Identification Document
   - Near Field Communication
 license: CC-BY-NC-SA-4.0
-repository-code: 'https://github.com/ry4000/ptdex'
-title: "Public Transport Index (PTDex)"
-type: dataset
-url: 'https://github.com/ry4000/ptdex/tree/main'
-version: 1.2026.0815
+commit: 83181bf714160c22c67a3c59f571c5e3cb466d77
+version: 1.2026.1207
+date-released: '2025-06-18'
+preferred-citation:
+    authors:
+    - given-names: "randy"
+    type: database
+    title: "Public Transport Index (PTDex)"
