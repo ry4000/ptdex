@@ -159,8 +159,15 @@ A public GitHub repository containing information about public transport cards.
 
 ---
 ## MIFARE DESFire Cards
-| IATA<br>ISO 3166-2<br>City | Name<br>Variant<br>Technology | Code | CCV/CVN<br>Emboss | Expiry Date<br>Magnetic Stripe<br>Printed Name |
-| --- | --- | --- | --- | --- |
+
+> [!IMPORTANT]
+>
+> ***PTDex*** lists include Application IDs (`AIDs`) that are publicly available via `NFC TagInfo by NXP`.
+> 
+> Cards with AIDs not publicly available via `NFC TagInfo by NXP` are listed as `PM3PM5` in lieu.
+
+| IATA<br>ISO 3166-2<br>City | Name<br>Variant<br>Technology | Code | CCV/CVN<br>Emboss | Expiry Date<br>Magnetic Stripe<br>Printed Name | AID |
+| --- | --- | --- | --- | --- | --- |
 | **ABE**<br>US-PA<br>Allentown | [**Masabi Justride**](https://www.masabi.com/justride)<br>[*ValleyRide*](https://lantabus.com/valleyride)<br>DESFire EV3 2k | 128 | -<br>- | -<br>-<br>- |
 | **ADL**<br>AU-SA<br>Adelaide | [**metroCARD**](https://forms.sa.gov.au/#/form/5e7c47e8ad9c65369c64bc95)<br>-<br>DESFire EV1 2k | QR | -<br>- | -<br>-<br>- | 
 | **AKL**<br>NZ-AUK<br>Auckland | [**AT HOP**](https://at.govt.nz/bus-train-ferry/at-hop-card/buy-hop-card/buycard)<br>-<br>DESFire EV1 4k | - | `###`<br>- | -<br>-<br>- |
@@ -205,7 +212,7 @@ A public GitHub repository containing information about public transport cards.
 | **LCY**<br>GB-LND<br>London | [**ITSO**](https://www.itso.org.uk)<br>[*The Key*](https://ticket.southeasternrailway.co.uk/search?modal=register)<br>DESFire EV1 4k | - | -<br>- | `DD/MM/YYYY`<br>-<br>Yes |
 | **LHR**<br>GB-LND<br>London | [**oyster**](https://tfl.gov.uk/fares/contactless-and-oyster-account)<br>-<br>DESFire EV1 2k | - | -<br>- | -<br>-<br>- |
 | **LHR**<br>GB-LND<br>London | [**oyster**](https://tfl.gov.uk/fares/contactless-and-oyster-account)<br>[*Visitor*](https://visitorshop.tfl.gov.uk/en/london-visitor-oyster-card)<br>DESFire EV1 2k | - | -<br>- | -<br>-<br>- |
-| **LJU**<br>SI-061<br>Ljubljana | [**Urbana**](https://www.lpp.si/en/frequently-asked-questions-and-answers#)<br>-<br>DESFire EV2 8k | 128 | -<br>- | -<br>-<br>- |
+| **LJU**<br>SI-061<br>Ljubljana | [**Urbana**](https://www.lpp.si/en/frequently-asked-questions-and-answers#)<br>-<br>DESFire EV2 8k | 128 | -<br>- | -<br>-<br>- | PM3PM5 |
 | **LPL**<br>GB-LIV<br>Liverpool | [**ITSO**](https://www.itso.org.uk)<br>[*MetroCard*](https://www.merseytravel.gov.uk/tickets-and-pricing/your-smartcard)<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- |
 | **MAD**<br>ES-MD<br>Madrid | [**Tarjeta Transporte Público**](https://crtm.es/billetes-y-tarifas/#Tarjetas)<br>*Multi*<br>DESFire EV3 4k | - | -<br>- | -<br>-<br>- |
 | **MAN**<br>GB-MAN<br>Stockport | [**ITSO**](https://www.itso.org.uk)<br>[*StagecoachSmart*](https://www.stagecoachbus.com/promos-and-offers/national/stagecoachsmart)<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- |
@@ -213,8 +220,8 @@ A public GitHub repository containing information about public transport cards.
 | **MEL**<br>AU-VIC<br>Melbourne | [**myki**](https://transport.vic.gov.au/manage-myki#buy/fare-type)<br>[*Gen 2C Youth (Charlie)*](https://transport.vic.gov.au/tickets-and-payments/myki/myki-types/youth)<br>DESFire EV3 4k | - | -<br>- | -<br>-<br>Optional |
 | **MIA**<br>US-FL<br>Miami | [**EASY Card**](https://transitstore.miamidade.gov)<br>-<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- |
 | **MKE**<br>US-WI<br>Milwaukee | [**Cubic Umo**](https://umomobility.com)<br>[*WisGo*](https://www.ridemcts.com/fares/where-to-buy#Buy_Online)<br>DESFire EV3 2k | UPC A<br>128 | -<br>- | -<br>Yes<br>- |
-| **MNL**<br>PH-00<br>Manila | [**beep**](https://beep.com.ph/where-to-buy-a-beep-card)<br>-<br>DESFire EV1 8k | - | -<br>- | `MMM/YYYY`<br>-<br>- |
-| **MNL**<br>PH-00<br>Manila | [**TRIPKO**](https://www.tripko.com.ph)<br>-<br>DESFire EV3 2k | - | -<br>- | -<br>-<br>- |
+| **MNL**<br>PH-00<br>Manila | [**beep**](https://beep.com.ph/where-to-buy-a-beep-card)<br>-<br>DESFire EV1 8k | - | -<br>- | `MMM/YYYY`<br>-<br>- | PM3PM5 |
+| **MNL**<br>PH-00<br>Manila | [**TRIPKO**](https://www.tripko.com.ph)<br>-<br>DESFire EV3 2k | - | -<br>- | -<br>-<br>- | PM3PM5 |
 | **OMA**<br>US-NE<br>Omaha | [**Cubic Umo**](https://umomobility.com)<br>[*Umo*](https://www.ometro.com/umo)<br>DESFire EV2 2k | UPC A<br>128 | `###`<br>- | -<br>Yes<br>- |
 | **ORD**<br>US-IL<br>Chicago | [**Ventra**](https://www.ventrachicago.com/purchase)<br>-<br>DESFire EV1 256b | - | `###`<br>- | `MM/YY`<br>-<br>- |
 | **OXR**<br>US-CA<br>Camarillo | [**Cubic Umo**](https://umomobility.com)<br>[*VCbuspass*](https://www.goventura.org/buy-vcbuspass)<br>DESFire EV2 2k | UPC A<br>128 | -<br>- | -<br>Yes<br>- |
@@ -307,6 +314,11 @@ A public GitHub repository containing information about public transport cards.
 
 ---
 ## MIFARE-Based Tickets
+
+> [!IMPORTANT]
+>
+> The below tickets are ***non-reloadable*** and are generally single trip/journey or day passes.
+
 | IATA<br>ISO 3166-2<br>City | Name<br>Technology | Code | CCV/CVN<br>Emboss | Expiry Time<br>Expiry Date | Magnetic Stripe<br>Printed Name |
 | --- | --- | --- | --- | --- | --- |
 | **AMS**<br>NL-NH<br>Amsterdam | [**GVB 24 Hours Ticket**](https://www.gvb.nl/en/travel-products/hour-and-day-tickets/gvb-day-ticket)<br>Ultralight EV1 48b | UPC A | -<br>- | -<br>`31/12/YYYY` | -<br>- |
