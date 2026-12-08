@@ -137,9 +137,11 @@ A public GitHub repository containing information about public transport cards.
 | **HBA**<br>AU-TAS<br>Hobart | [**GreenCard**](https://greencard.metrotas.com.au/signup/details)<br>-<br>Classic 4k | - | -<br>- | -<br>-<br>- |
 | **HBA**<br>AU-TAS<br>Hobart | [**Smartcard**](https://www.transport.tas.gov.au/public_transport/bus_timetables/ticketing)<br>-<br>Classic 1k 7b | - | -<br>- | -<br>-<br>- |
 | **LAX**<br>US-CA<br>Los Angeles | [**TAP**](https://www.taptogo.net/TAPPurchase)<br>-<br>Classic EV1 1k | - | -<br>- | -<br>-<br>- |
+| **KUN**<br>LT-16<br>Kaunas | [**Žiogas**](https://www.kvt.lt/bilietai/kauno-kortele-2/)<br>-<br>Classic 4k | 128 | -<br>- | -<br>-<br>- |
 | **PER**<br>AU-WA<br>Perth | [**SmartRider**](https://www.transperth.wa.gov.au/smartrider/types-of-smartrider/standard-smartrider)<br>-<br>Classic EV1 1k | - | -<br>- | -<br>-<br>- |
 | **SCL**<br>CL-RM<br>Santiago | [**bip!**](https://www.red.cl/en/rates-and-top-ups/bip-card)<br>-<br>Classic EV1 1k | 128 | -<br>- | -<br>-<br>- |
 | **TPE**<br>TW-TPE<br>Taipei | [**一卡通**](https://www.i-pass.com.tw/en/Page/StandardAdult)<br>-<br>Classic EV1 1k | - | -<br>- | -<br>-<br>- |
+| **VNO**<br>LT-58<br>Vilnius | [**LUDU**](https://judu.lt/en/for-public-transport-passengers/judu-card/)<br>-<br>Classic 4k | 128 | -<br>- | -<br>-<br>- |
 | **ZAG**<br>HR-21<br>Zagreb | [**Vrijednosna Karta**](https://www.zet.hr/tickets-and-fares/stored-value-card-and-multi-day-ticket/604)<br>-<br>Classic EV1 1k | - | -<br>- | -<br>-<br>- |
 
 > [!NOTE]
@@ -148,8 +150,10 @@ A public GitHub repository containing information about public transport cards.
 > 3. **AMS OV-chipkaart** has a hologram that covers the entire back of the card.
 > 4. **AMS OV-chipkaart** *Anonymous* does not always have an EAN 13 barcode at the back.
 > 5. **LAX TAP** is an abbreviation for `Transit Access Pass`.
-> 6. **TPE 一卡通** in English is `iPASS`.
-> 7. **ZAG Vrijednosna Karta** in English is `Value Card`.
+> 6. **KUN Žiogas** in English is `Grasshopper`.
+> 7. **KUN Žiogas** has a **[self-service](https://savitarna.kaunoziogas.lt/sign-in)** registration PIN in the form of `XX####xx`.
+> 8. **TPE 一卡通** in English is `iPASS`.
+> 9. **ZAG Vrijednosna Karta** in English is `Value Card`.
 
 - [**Back to PTDex**](#randys-public-transport-index-ptdex)
 
