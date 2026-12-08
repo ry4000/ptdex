@@ -216,8 +216,9 @@ A public GitHub repository containing information about public transport cards.
 | **LPL**<br>GB-LIV<br>Liverpool | [**ITSO**](https://www.itso.org.uk)<br>[*MetroCard*](https://www.merseytravel.gov.uk/tickets-and-pricing/your-smartcard)<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- |
 | **MAD**<br>ES-MD<br>Madrid | [**Tarjeta Transporte Público**](https://crtm.es/billetes-y-tarifas/#Tarjetas)<br>*Multi*<br>DESFire EV3 4k | - | -<br>- | -<br>-<br>- |
 | **MAN**<br>GB-MAN<br>Stockport | [**ITSO**](https://www.itso.org.uk)<br>[*StagecoachSmart*](https://www.stagecoachbus.com/promos-and-offers/national/stagecoachsmart)<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- |
-| **MEL**<br>AU-VIC<br>Melbourne | [**myki**](https://transport.vic.gov.au/manage-myki#buy/fare-type)<br>*Gen 2C (Purple)*<br>DESFire EV3 4k | - | -<br>- | -<br>-<br>Optional |
-| **MEL**<br>AU-VIC<br>Melbourne | [**myki**](https://transport.vic.gov.au/manage-myki#buy/fare-type)<br>[*Gen 2C Youth (Charlie)*](https://transport.vic.gov.au/tickets-and-payments/myki/myki-types/youth)<br>DESFire EV3 4k | - | -<br>- | -<br>-<br>Optional |
+| **MEL**<br>AU-VIC<br>Melbourne | [**myki**](https://transport.vic.gov.au/manage-myki#buy/fare-type)<br>*Gen 2B (PTV Gray)*<br>DESFire EV3 4k | - | -<br>- | -<br>-<br>Optional |
+| **MEL**<br>AU-VIC<br>Melbourne | [**myki**](https://transport.vic.gov.au/manage-myki#buy/fare-type)<br>*Gen 2C (Transport Victoria Purple)*<br>DESFire EV3 4k | - | -<br>- | -<br>-<br>Optional |
+| **MEL**<br>AU-VIC<br>Melbourne | [**myki**](https://transport.vic.gov.au/manage-myki#buy/fare-type)<br>[*Gen 2C Youth (2026)*](https://transport.vic.gov.au/tickets-and-payments/myki/myki-types/youth)<br>DESFire EV3 4k | - | -<br>- | -<br>-<br>Optional |
 | **MIA**<br>US-FL<br>Miami | [**EASY Card**](https://transitstore.miamidade.gov)<br>-<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- |
 | **MKE**<br>US-WI<br>Milwaukee | [**Cubic Umo**](https://umomobility.com)<br>[*WisGo*](https://www.ridemcts.com/fares/where-to-buy#Buy_Online)<br>DESFire EV3 2k | UPC A<br>128 | -<br>- | -<br>Yes<br>- |
 | **MNL**<br>PH-00<br>Manila | [**beep**](https://beep.com.ph/where-to-buy-a-beep-card)<br>-<br>DESFire EV1 8k | - | -<br>- | `MMM/YYYY`<br>-<br>- | PM3PM5 |
@@ -270,13 +271,14 @@ A public GitHub repository containing information about public transport cards.
 > 20. **IST İstanbulkart**'s QR Code contains the card number, UID, and [**their website**](https://www.istanbulkart.istanbul).
 > 21. **MAD Tarjeta Transporte Público** in English is `Public Transport Card`.
 > 22. **MEL myki** prints the commuter's name if it's registered and requested at the time of online purchase/replacement.
-> 23. **MEL myki (Youth [Charlie])** is the winning Youth myki design for 2026; [**2027**](https://engage.vic.gov.au/youthmyki)'s design is to be announced in September 2026.
-> 24. **MNL TRIPKO** in English is `MYTRIP`.
-> 25. **YVR Compass Mini** and **YVR Compass Wearable** are only sold at Waterfront Station's TransLink Customer Service Centre.
-> 26. **YVR Compass Wearable**'s CVN is written on the issued receipt.
-> 27. **YYZ PRESTO**'s emboss is `P` in Braille and only appears on some PRESTO batches.
-> 28. **YYZ PRESTO**'s printed date is the production date *not the expiry date*.
-> 29. **YYZ PRESTO Commemorative**'s limited-edition design is soccer-themed; other limited-edition designs have been issued.
+> 23. **MEL myki (Youth [2026])** was designed by **[Charlie Bindokas](https://www.busnews.com.au/youth-myki-free-travel/)** as part of a state-wide competition.
+> 24. **MEL myki (Youth [[2027](https://engage.vic.gov.au/youthmyki]https://transport.vic.gov.au/news-and-resources/news/youth-myki-design-competition-winner-announced)])** will be sold online in January 2027 and was designed by Ryan.
+> 25. **MNL TRIPKO** in English is `MYTRIP`.
+> 26. **YVR Compass Mini** and **YVR Compass Wearable** are only sold at Waterfront Station's TransLink Customer Service Centre.
+> 27. **YVR Compass Wearable**'s CVN is written on the issued receipt.
+> 28. **YYZ PRESTO**'s emboss is `P` in Braille and only appears on some PRESTO batches.
+> 29. **YYZ PRESTO**'s printed date is the production date *not the expiry date*.
+> 30. **YYZ PRESTO Commemorative**'s limited-edition design is soccer-themed; other limited-edition designs have been issued.
 
 - [**Back to PTDex**](#randys-public-transport-index-ptdex)
 
