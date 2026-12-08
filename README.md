@@ -166,7 +166,7 @@ A public GitHub repository containing information about public transport cards.
 | **AKL**<br>NZ-AUK<br>Auckland | [**AT HOP**](https://at.govt.nz/bus-train-ferry/at-hop-card/buy-hop-card/buycard)<br>-<br>DESFire EV1 4k | - | `###`<br>- | -<br>-<br>- |
 | **ALB**<br>US-NY<br>Albany | [**Genfare e-Fare**](https://genfare.com/products/e-fare)<br>[*Navigator*](https://nav.cdta.org/efare/store/loadProducts)<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- |
 | **ATH**<br>GR-I<br>Athens | [**ATH.ENA**](https://www.athenacard.gr/index.jsp)<br>-<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- |
-| **ATL**<br>US<br>Atlanta | [**breeze**](https://www.breezecard.com)<br>*Gen 2 (Silver)*<br>DESFire EV1 4k | 128 | -<br>- | -<br>-<br>- |
+| **ATL**<br>US-GA<br>Atlanta | [**breeze**](https://www.breezecard.com)<br>*Gen 2 (Silver)*<br>DESFire EV1 4k | 128 | -<br>- | -<br>-<br>- |
 | **BDL**<br>US-CT<br>Hartford | [**Go CT**](https://buypasses.storesecured.com)<br>-<br>DESFire EV1 4k | UPC A<br>128 | -<br>- | -<br>Yes<br>- |
 | **BGO**<br>NO-46<br>Bergen | [**Skyss Kort**](https://www.skyss.no/en/tickets-and-prices/buying-tickets/order-skyss-travelcard)<br>-<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- |
 | **BKK**<br>TH-10<br>Bangkok | [**BEM SVC**](https://metro.bemplc.co.th/Ticket-Token?ty=3)<br>-<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- |
