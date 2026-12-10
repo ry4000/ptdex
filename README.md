@@ -329,6 +329,7 @@ A public GitHub repository containing information about public transport cards.
 | **BKK**<br>TH-10<br>Bangkok | [**BTS Ticket**](https://www.bts.co.th/eng/tickets/ticket-journey.html)<br> Ultralight C | QR | -<br>- | -<br>- | -<br>- |
 | **BKK**<br>TH-10<br>Bangkok | [**EBM Ticket**](https://ebm.co.th/en/ticket-journey)<br> Ultralight C | QR | -<br>- | -<br>- | -<br>- |
 | **DOH**<br>QA-DA<br>Doha | [**Day Pass**](https://www.qr.com.qa/fares-and-travel-cards)<br>Ultralight EV1 48b | - | -<br>- | `02:58`<br>`DD MMM YYYY` | -<br>- |
+| **GOT**<br>SE-O<br>Göteborg | [**Single Ticket**](https://www.vasttrafik.se/en/Tickets/single-tickets/)<br>Ultralight EV1 48b | - | -<br>- | -<br>- | -<br>- |
 | **GLA**<br>GB-GLG<br>Glasgow | [**SPT Ticket**](https://www.spt.co.uk/tickets/subway-tickets)<br>Ultralight 48b | - | -<br>- | -<br>- | -<br>- |
 | **HKG**<br>CN-HK<br>Hong Kong | [**MTR Ticket**](https://www.mtr.com.hk/en/customer/tickets/promotions_4persons.html)<br>Ultralight C | 128 | -<br>- | -<br>- | -<br>- |
 | **LAS**<br>US-NV<br>Las Vegas | [**Monorail Ticket**](https://tix.lvmonorail.com/purchase)<br>Ultralight EV1 48b | - | -<br>- | -<br>- | -<br>-
