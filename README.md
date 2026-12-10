@@ -116,14 +116,16 @@ A public GitHub repository containing information about public transport cards.
 ## Java-Based Cards
 | IATA<br>ISO 3166-2<br>City | Name<br>Variant<br>Card OS | Code | CCV/CVN<br>Emboss | Expiry Date<br>Magnetic Stripe<br>Printed Name |
 | --- | --- | --- | --- | --- |
+| **AMS**<br>NL-NH<br>Amsterdam | [**OV-pas**](https://www.ovpay.nl/en/ov-pas)<br>-<br>Gemalto TOP | - | -<br>- | `MM/YY`<br>-<br>Yes |
 | **ATL**<br>US-GA<br>Atlanta | [**breeze**](https://itsmarta.com/betterbreeze.aspx)<br>*Gen 3 (Orange)*<br>G+D Sm@rtCafé | 128 | `###`<br>- | -<br>Yes<br>- |
 | **WLG**<br>NZ-WGN<br>Wellington | [**Snapper**](https://www.snapper.co.nz/)<br>*Gen 1a*<br>NXP JCOP 31 | - | `###`<br>- | -<br>-<br>- |
 | **WLG**<br>NZ-WGN<br>Wellington | [**Snapper**](https://www.snapper.co.nz/)<br>*Gen 1b*<br>NXP Java | - | `###`<br>- | -<br>-<br>- |
 > [!NOTE]
-> 1. This Section does not include [**MIFARE-Based Cards**](#mifare-based-cards)/[**MIFARE-Based Tickets**](#mifare-based-tickets).
-> 2. **ATL breeze** *Gen 3 Orange* also includes an ISO/IEC 7816-4 contact chip.
-> 3. **WLG Snapper** uses a variant of T-money.
-> 4. **WLG Snapper** *Gen 1b* also includes an ISO/IEC 7816-4 contact chip.
+> 1. **AMS OV-pas** in English is `Public Transort Pass`.
+> 2. **AMS OV-pas** allows commuters to personalise their card with a 44-character message spread across two 22-character lines.
+> 3. **ATL breeze** *Gen 3 Orange* also includes an ISO/IEC 7816-4 contact chip.
+> 4. **WLG Snapper** uses a variant of T-money.
+> 5. **WLG Snapper** *Gen 1b* also includes an ISO/IEC 7816-4 contact chip.
 
 - [**Back to PTDex**](#randys-public-transport-index-ptdex)
 
@@ -290,13 +292,16 @@ A public GitHub repository containing information about public transport cards.
 | **KUL**<br>MY-14<br>Kuala Lumpur | [**Touch 'n Go**](https://www.touchngo.com.my/consumer/toll/card)<br>[*Classic*](https://www.touchngo.com.my/consumer/toll/card/classic-card)<br>Plus 4k | - | -<br>- | `MM/YY`<br>-<br>- |
 | **KUL**<br>MY-14<br>Kuala Lumpur | [**Touch 'n Go**](https://www.touchngo.com.my/consumer/toll/card)<br>[*Enhanced*](https://shop.touchngo.com.my/touch-n-go-enhanced-nfc.html)<br>Plus EV2 4k | QR | -<br>- | `MM/YY`<br>-<br>- | 
 | **MLA**<br>MT-60<br>Valletta | [**tallinja**](https://www.publictransport.com.mt/)<br>[*Adult*](https://www.publictransport.com.mt/rates-offers-local/)<br>Plus EV2 2k | 128 | -<br>- | =<br>-<br>Yes |
+| **TLL**<br>EE-784<br>Tallinn | [**Ühiskaart**](https://tallinn.pilet.ee)<br>-<br>Plus S 2k | 128<br>QR | -<br>- | -<br>-<br>- |
 | **TPE**<br>TW-TPE<br>Taipei | [**一卡通 PLUS**](https://www.i-pass.com.tw/en/Page/StandardAdult)<br>-<br>Plus EV2 2k | - | -<br>- | -<br>-<br>- |
 
 > [!NOTE]
 >
 > 1. **KUL Touch n' Go Enhanced**'s QR Code directs commuters to download their [**eWallet App**](https://cdn.tngdigital.com.my/s/landing/index.html).
 > 2. **MLA tallinja Adult** requires [**registration**](https://www.publictransport.com.mt/personalised-tallinja-card/register-now/).
-> 3. **TPE 一卡通 PLUS** in English is `iPASS PLUS`.
+> 3. **TLL Ühiskaart** in English is `Public Transport Card`.
+> 4. **TLL Ühiskaart**'s QR Code directs commuters to the [**Tallinna Transpordiamet**](https://transport.tallinn.ee).
+> 5. **TPE 一卡通 PLUS** in English is `iPASS PLUS`.
 
 - [**Back to PTDex**](#randys-public-transport-index-ptdex)
 
