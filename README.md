@@ -334,9 +334,9 @@ A public GitHub repository containing information about public transport cards.
 | **BKK**<br>TH-10<br>Bangkok | [**BTS Ticket**](https://www.bts.co.th/eng/tickets/ticket-journey.html)<br> Ultralight C | QR | -<br>- | -<br>- | -<br>- |
 | **BKK**<br>TH-10<br>Bangkok | [**EBM Ticket**](https://ebm.co.th/en/ticket-journey)<br> Ultralight C | QR | -<br>- | -<br>- | -<br>- |
 | **DOH**<br>QA-DA<br>Doha | [**Day Pass**](https://www.qr.com.qa/fares-and-travel-cards)<br>Ultralight EV1 48b | - | -<br>- | `02:58`<br>`DD MMM YYYY` | -<br>- |
-| **GOT**<br>SE-O<br>Göteborg | [**Single Ticket**](https://www.vasttrafik.se/en/Tickets/single-tickets/)<br>Ultralight EV1 48b | - | -<br>- | -<br>- | -<br>- |
+| **GOT**<br>SE-O<br>Göteborg | [**Enkelbiljett**](https://www.vasttrafik.se/en/Tickets/single-tickets/)<br>Ultralight EV1 48b | - | -<br>- | -<br>- | -<br>- |
 | **GLA**<br>GB-GLG<br>Glasgow | [**SPT Ticket**](https://www.spt.co.uk/tickets/subway-tickets)<br>Ultralight 48b | - | -<br>- | -<br>- | -<br>- |
-| **HKG**<br>CN-HK<br>Hong Kong | [**MTR Ticket**](https://www.mtr.com.hk/en/customer/tickets/promotions_4persons.html)<br>Ultralight C | 128 | -<br>- | -<br>- | -<br>- |
+| **HKG**<br>CN-HK<br>Hong Kong | [**2/3/4人行-單程票**](https://www.mtr.com.hk/en/customer/tickets/promotions_4persons.html)<br>Ultralight C | 128 | -<br>- | -<br>- | -<br>- |
 | **LAS**<br>US-NV<br>Las Vegas | [**Monorail Ticket**](https://tix.lvmonorail.com/purchase)<br>Ultralight EV1 48b | - | -<br>- | -<br>- | -<br>-
 | **LHR**<br>GB-LND<br>London | [**oyster**](https://tfl.gov.uk/fares/ways-to-pay/bus-and-tram-pass)<br>Classic EV1 | - | -<br>- | -<br>- | -<br>- |
 | **MNL**<br>PH-00<br>Manila | [**LRT Ticket**](https://www.lrta.gov.ph/tickets-and-fares)<br>Ultralight C | - | -<br>- | -<br>- | -<br>- |
@@ -346,21 +346,21 @@ A public GitHub repository containing information about public transport cards.
 | **ORD**<br>US-IL<br>Chicago | [**Ticket**](https://www.transitchicago.com/fares)<br>Ultralight EV1 48b | - | -<br>- | -<br>- | -<br>- |
 | **STL**<br>US-MO<br>St Louis | [**Ride On Pass**](https://www.metrostlouis.org/nextgenfare/)<br>Ultralight EV1 128b | - | -<br>- | -<br>`MM/DD/YYYY` | -<br>- |
 | **SYD**<br>AU-NSW<br>Sydney | [**Ticket**](https://transportnsw.info/tickets-fares/fares/opal-single-tickets)<br>Ultralight C | - | -<br>- | `4am`<br>`DD.MM.YYYY` | -<br>- |
-| **YUL**<br>CA-QC<br>Montréal | [**The Occasional**](https://www.stm.info/en/info/fares/opus-cards-and-other-fare-media/occasional-card)<br>Ultralight EV1 48b | - | -<br>- | -<br>- | -<br>- |
+| **YUL**<br>CA-QC<br>Montréal | [**L'occasionnelle**](https://www.stm.info/en/info/fares/opus-cards-and-other-fare-media/occasional-card)<br>Ultralight EV1 48b | - | -<br>- | -<br>- | -<br>- |
 | **YVR**<br>CA-BC<br>Vancouver | [**Ticket**](https://www.translink.ca/transit-fares/where-to-buy#compass-tickets)<br>Ultralight EV1 48b | - | -<br>- | -<br>- | -<br>- |
-| **YYZ**<br>CA-ON<br>Toronto | [**PRESTO TTC Ticket**](https://prestocard.ca/en/products/presto-ttc-tickets)<br>Ultralight C | - | -<br>- | -<br>- | -<br>- |
+| **YYZ**<br>CA-ON<br>Toronto | [**Billet PRESTO TTC**](https://prestocard.ca/en/products/presto-ttc-tickets)<br>Ultralight C | - | -<br>- | -<br>- | -<br>- |
 
 > [!NOTE]
 >
 > 1. **BKK BTS Ticket**'s QR Code directs commuters to the [**BTS SkyTrain Route Map (PDF)**](http://www.bts.co.th/btsroutes).
 > 2. **BKK EBM Ticket**'s QR Code directs commuters to the [**EBM System Map (PDF)**](https://www.ebm.co.th/qr/routes).
 > 3. **GLA SPT Ticket**'s chip is a [**my-d move lean**](https://www.infineon.com/products/security-smart-card-solutions/contactless-memories/my-d-move-lean) *which is equivalent to MIFARE Ultralight*.
-> 4. **HKG MTR Ticket** is an [**Airport Express Group of 2/3/4 Single Journey Ticket Set**](https://www.mtr.com.hk/en/customer/tickets/promotions_4persons.html).
-> 5. **HKG MTR Ticket** in Chinese (Traditional) is `2/3/4人行-單程票`.
+> 4. **GOT Enkelbiljett** in English is `Single Ticket`.
+> 5. **HKG 2/3/4人行-單程票** is English is `Airport Express Group of 2/3/4 Single Journey Ticket Set`.
 > 6. **LHR oyster** is a [**One Day Bus and Tram Pass**](https://tfl.gov.uk/fares/ways-to-pay/bus-and-tram-pass).
 > 7. **STL Ride On Pass**' `Expiry Date` refers to hard-coded expiry date rather than the activated expiry date.
 > 8. **SYD Ticket** expires at 4am the day after the purchase date.
-> 9. **YUL The Occasional** in French (Canada) is `L'occasionnelle`.
-> 10. **YYZ PRESTO Ticket** in French (Canada) is `PRESTO Billet`.
+> 9. **YUL L'occasionnelle** in English is `The Occasional`.
+> 10. **YYZ Billet PRESTO TTC** in English is `PRESTO TTC Ticket`.
 
 - [**Back to PTDex**](#randys-public-transport-index-ptdex)
