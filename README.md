@@ -164,21 +164,22 @@ A public GitHub repository containing information about public transport cards.
 
 > [!IMPORTANT]
 >
-> ***PTDex*** lists include Application IDs (`AIDs`) that are publicly available via `NFC TagInfo by NXP`.
+> ***PTDex*** lists include Application IDs (`AIDs`) that are publicly available via `NFC TagInfo by NXP` in big-endian.
 > 
 > Cards with AIDs not publicly available via `NFC TagInfo by NXP` are listed as `PM3PM5` in lieu.
 
 | IATA<br>ISO 3166-2<br>City | Name<br>Variant<br>Technology | Code | CCV/CVN<br>Emboss | Expiry Date<br>Magnetic Stripe<br>Printed Name | AID |
 | --- | --- | --- | --- | --- | --- |
-| **ABE**<br>US-PA<br>Allentown | [**Masabi Justride**](https://www.masabi.com/justride)<br>[*ValleyRide*](https://lantabus.com/valleyride)<br>DESFire EV3 2k | 128 | -<br>- | -<br>-<br>- |
-| **ADL**<br>AU-SA<br>Adelaide | [**metroCARD**](https://forms.sa.gov.au/#/form/5e7c47e8ad9c65369c64bc95)<br>-<br>DESFire EV1 2k | QR | -<br>- | -<br>-<br>- | 
-| **AKL**<br>NZ-AUK<br>Auckland | [**AT HOP**](https://at.govt.nz/bus-train-ferry/at-hop-card/buy-hop-card/buycard)<br>-<br>DESFire EV1 4k | - | `###`<br>- | -<br>-<br>- |
+| **ABE**<br>US-PA<br>Allentown | [**Masabi Justride**](https://www.masabi.com/justride)<br>[*ValleyRide*](https://lantabus.com/valleyride)<br>DESFire EV3 2k | 128 | -<br>- | -<br>-<br>- | 6C006C |
+| **ADL**<br>AU-SA<br>Adelaide | [**metroCARD**](https://forms.sa.gov.au/#/form/5e7c47e8ad9c65369c64bc95)<br>-<br>DESFire EV1 2k | QR | -<br>- | -<br>-<br>- | F206B0 |
+| **AKL**<br>NZ-AUK<br>Auckland | [**AT HOP**](https://at.govt.nz/bus-train-ferry/at-hop-card/buy-hop-card/buycard)<br>-<br>DESFire EV1 4k | - | `###`<br>- | -<br>-<br>- | FFFFFF<br>554000 |
 | **ALB**<br>US-NY<br>Albany | [**Genfare e-Fare**](https://genfare.com/products/e-fare)<br>[*Navigator*](https://nav.cdta.org/efare/store/loadProducts)<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- |
-| **ATH**<br>GR-I<br>Athens | [**ATH.ENA**](https://www.athenacard.gr/index.jsp)<br>-<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- |
-| **ATL**<br>US-GA<br>Atlanta | [**breeze**](https://www.breezecard.com)<br>*Gen 2 (Silver)*<br>DESFire EV1 4k | 128 | -<br>- | -<br>-<br>- |
-| **BDL**<br>US-CT<br>Hartford | [**Go CT**](https://buypasses.storesecured.com)<br>-<br>DESFire EV1 4k | UPC A<br>128 | -<br>- | -<br>Yes<br>- |
-| **BGO**<br>NO-46<br>Bergen | [**Skyss Kort**](https://www.skyss.no/en/tickets-and-prices/buying-tickets/order-skyss-travelcard)<br>-<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- |
-| **BKK**<br>TH-10<br>Bangkok | [**BEM SVC**](https://metro.bemplc.co.th/Ticket-Token?ty=3)<br>-<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- |
+| **ATH**<br>GR-I<br>Athens | [**ATH.ENA**](https://www.athenacard.gr/index.jsp)<br>-<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- | 415431 |
+| **ATL**<br>US-GA<br>Atlanta | [**breeze**](https://www.breezecard.com)<br>*Gen 2 (Silver)*<br>DESFire EV1 4k | 128 | -<br>- | -<br>-<br>- | 000001 |
+| **AUS**<br>US-TX<br>Austin | [**Cubic Umo**](https://umomobility.com/)<br>[*Reloadable Fare Card*](https://www.capmetro.org/howtobuy)<br>DESFire EV3 2k | UPC A<br>128 | -<br>- | -<br>Yes<br>- | C65B80<br>992CB5<br>677F8E<br>A4237D<br>087522
+| **BDL**<br>US-CT<br>Hartford | [**Go CT**](https://buypasses.storesecured.com)<br>-<br>DESFire EV1 4k | UPC A<br>128 | -<br>- | -<br>Yes<br>- | F212A0 |
+| **BGO**<br>NO-46<br>Bergen | [**Skyss Kort**](https://www.skyss.no/en/tickets-and-prices/buying-tickets/order-skyss-travelcard)<br>-<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- | 578000<br>578001 |
+| **BKK**<br>TH-10<br>Bangkok | [**BEM Stored Value Card**](https://metro.bemplc.co.th/Ticket-Token?ty=3)<br>-<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- | 015342<br>025342<br>035342<br>045342<br>055342<br>065342<br>075342<br>085342<br>095342<br>0A5342<br>0B5342<br>0C5342<br>0D5342<br>0E5342<br>0F5342<br>105342<br>115342 |
 | **BKK**<br>TH-10<br>Bangkok | [**Rabbit**](https://www.bts.co.th/eng/tickets/ticket-rabbit.html)<br>-<br>DESFire EV3 4k | - | -<br>- | -<br>-<br>- |
 | **BLI**<br>US-WA<br>Bellingham | [**Cubic Umo**](https://umomobility.com)<br>-<br>DESFire EV2 2k | 128 | -<br>- | -<br>Yes<br>- |
 | **BNE**<br>AU-QLD<br>Brisbane | [**go**](https://gocard.translink.com.au/webtix/tickets-and-fares/go-card/online/buy/step-one)<br>-<br>Classic EV1 1k | - | -<br>- | -<br>-<br>- |
@@ -210,6 +211,7 @@ A public GitHub repository containing information about public transport cards.
 | **ITH**<br>US-NY<br>Ithaca | [**Genfare e-Fare**](https://genfare.com/products/e-fare)<br>[*Tcard*](https://tcat-prod.gfcp.io/efare/store/loadProducts)<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- |
 | **JFK**<br>US-NY<br>New York City | [**OMNY**](https://omny.info/omny-card)<br>-<br>DESFire EV2 16k | 128 | `###`<br>- | `MM/YY`<br>-<br>- |
 | **JVL**<br>US-WI<br>Janesville | [**Genfare e-Fare**](https://genfare.com/products/e-fare)<br>[*MyJTS*](https://jts-prod.gfcp.io/efare/store/loadProducts)<br>DESFire EV1 4k | - | `###`<br>- | -<br>-<br>- |
+| **LBA**<br>GB-LDS<br>Sheffield | [**ITSO**](https://www.itso.org.uk)<br>[*Smartcard*](https://www.sytravelmaster.com/)<br>DESFire EV1 4k | - | -<br>- | -<br>-<br>- | A00216<br>F40110<br>F40111<br>F40112<br>F40113<br>F40114 |
 | **LBA**<br>GB-LDS<br>West Yorkshire | [**ITSO**](https://www.itso.org.uk)<br>[*MCard*](https://m-card.co.uk/the-cards/travelcash)<br>DESFire EV1 4k | EAN 13 | -<br>- | -<br>-<br>- |
 | **LCY**<br>GB-LND<br>London | [**ITSO**](https://www.itso.org.uk)<br>[*The Key*](https://ticket.southeasternrailway.co.uk/search?modal=register)<br>DESFire EV1 4k | - | -<br>- | `DD/MM/YYYY`<br>-<br>Yes |
 | **LHR**<br>GB-LND<br>London | [**oyster**](https://tfl.gov.uk/fares/contactless-and-oyster-account)<br>-<br>DESFire EV1 2k | - | -<br>- | -<br>-<br>- |
@@ -225,6 +227,7 @@ A public GitHub repository containing information about public transport cards.
 | **MKE**<br>US-WI<br>Milwaukee | [**Cubic Umo**](https://umomobility.com)<br>[*WisGo*](https://www.ridemcts.com/fares/where-to-buy#Buy_Online)<br>DESFire EV3 2k | UPC A<br>128 | -<br>- | -<br>Yes<br>- |
 | **MNL**<br>PH-00<br>Manila | [**beep**](https://beep.com.ph/where-to-buy-a-beep-card)<br>-<br>DESFire EV1 8k | - | -<br>- | `MMM/YYYY`<br>-<br>- | PM3PM5 |
 | **MNL**<br>PH-00<br>Manila | [**TRIPKO**](https://www.tripko.com.ph)<br>-<br>DESFire EV3 2k | - | -<br>- | -<br>-<br>- | PM3PM5 |
+| **NQY**<br>GB-CON<br>Cornwall | [**ITSO**](https://www.itso.org.uk)<br>[*Travelcard*](https://buytickets.travelwest.info/)<br>DESFire EV1 4k | - | `###`<br>- | -<br>-<br>- | A00216<br>F40110<br>F40111<br>F40112<br>F40113<br>F40114 |
 | **OMA**<br>US-NE<br>Omaha | [**Cubic Umo**](https://umomobility.com)<br>[*Umo*](https://www.ometro.com/umo)<br>DESFire EV2 2k | UPC A<br>128 | `###`<br>- | -<br>Yes<br>- |
 | **ORD**<br>US-IL<br>Chicago | [**Ventra**](https://www.ventrachicago.com/purchase)<br>-<br>DESFire EV1 256b | - | `###`<br>- | `MM/YY`<br>-<br>- |
 | **OXR**<br>US-CA<br>Camarillo | [**Cubic Umo**](https://umomobility.com)<br>[*VCbuspass*](https://www.goventura.org/buy-vcbuspass)<br>DESFire EV2 2k | UPC A<br>128 | -<br>- | -<br>Yes<br>- |
