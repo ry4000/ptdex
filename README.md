@@ -56,8 +56,8 @@ A public GitHub repository containing information about public transport cards.
 | **TUF**<br>FR-CVL<br>Centre-Val de Loire | [**JVMalin**](https://www.jvmalin.fr/en/) |
 | **YUL**<br>CA-QC<br>Montréal | [**OPUS**](https://www.stm.info/en/info/fares/opus-cards-and-other-fare-media/opus-card#titre-h2-OPUS_card_purchase--1) |
 
-
 > [!NOTE]
+> 
 > 1. **NCE La Carte** *Solo Secours* in English is `The Card - Solo Rescue`.
 > 2. **NCE La Carte** *Solo Secours*'s QR Code is a shortened URL to download their [**Android App**](https://play.google.com/store/apps/details?id=eu.mobeepass.walletapplication).
 > 3. **YUL OPUS** also includes an ISO/IEC 7816-4 contact chip.
@@ -72,7 +72,7 @@ A public GitHub repository containing information about public transport cards.
 | **CTS**<br>JP-01<br>Hokkaido | [**Kitaca**](https://www.jrhokkaido.co.jp/global/english/ticket/kitaca/kitaca02.html)<br>-<br>- | JH<br>Silver<br>1 | 0101<br>05<br>31 (RC-S114) | 0003 | 008B<br>090F<br>108F<br>10CB<br>184B<br>208B<br>20CB<br>210B<br>214B<br>218B |
 | **FUK**<br>JP-40<br>Fukuoka | [**Hayakaken**](https://subway.city.fukuoka.lg.jp/eng/fare/one/#no02)<br>はやかけん<br>- | FC<br>Silver<br>1 | 0101<br>05<br>31 (RC-S114) | 0003<br><br><br><br><br><br>FE00<br><br><br><br>927A | 008B<br>090F<br>108F<br>10CB<br><br>394B<br>398B<br>39C9<br><br>028B<br>02CB |
 | **FUK**<br>JP-40<br>Fukuoka | [**Hayakaken**](https://subway.city.fukuoka.lg.jp/eng/fare/one/#no02)<br>はやかけん (いちょう)<br>*Ginkgo* | FC<br>Silver<br>1 | 0101<br>05<br>31 (RC-S114) | 0003<br><br><br><br><br><br>FE00<br><br><br><br>927A | 008B<br>090F<br>108F<br>10CB<br><br>394B<br>398B<br>39C9<br><br>028B<br>02CB |
-| **FUK**<br>JP-40<br>Fukuoka | [**nimoca**](https://www.nimoca.jp/language/en)<br>-<br>- | NR<br>Silver<br>1 | 0101<br>05<br>31 (RC-S114) | 0003 | 008B<br>090F<br>108F<br>10CB | 
+| **FUK**<br>JP-40<br>Fukuoka | [**nimoca**](https://www.nimoca.jp/language/en)<br>-<br>- | NR<br>Silver<br>1 | 0101<br>05<br>31 (RC-S114) | 0003 | 008B<br>090F<br>108F<br>10CB |
 | **FUK**<br>JP-40<br>Fukuoka | [**SUGOCA**](https://www.jrkyushu.co.jp/sugoca/buy/new)<br>-<br>- | JK<br>Silver<br>1 | 0101<br>05<br>31 (RC-S114) | 0003 | 008B<br>090F<br>108F<br>10CB |
 | **FUK**<br>JP-40<br>Fukuoka | [**SUGOCA**](https://www.jrkyushu.co.jp/sugoca/buy/new)<br>-<br>[*mono*](https://www.kitakyushu-monorail.co.jp/fare/ic-card.php) | JK<br>Silver<br>1 | 0101<br>05<br>31 (RC-S114) | 0003<br><br><br><br><br><br><br>FE00 | 008B<br>090F<br>108F<br>10CB<br><br>394B<br>398B<br>39C9 |
 | **HKG**<br>CN-HK<br>Hong Kong | [**Octopus**](https://www.octopus.com.hk/en/consumer/tourist/channels/index.html)<br>迷你八達通<br>[*Mini*](https://www.octopus.com.hk/en/consumer/octopus-cards/products/sold-octopus/mini-octopus.html) | -<br>Black<br>0 | 0101<br>01<br>44 (RC-SA20/1) | 8008 | 0117<br>100B |
@@ -98,6 +98,7 @@ A public GitHub repository containing information about public transport cards.
 | **SIN**<br>SG-01<br>Singapore | [**EZ-Link**](https://ezlink.simplygo.com.sg/card-charm/ezlink)<br>-<br>- | -<br>Blue<br>0 | 0101<br>03<br>00 (RC-S830) | 0102 | - |
 
 > [!NOTE]
+> 
 > 1. **HKG Octopus Tourist T-Union** is a dual-tech card.
 > 2. **HKG Octopus Tourist T-Union**'s QR Code is a [**shortened URL**](https://www.octopus.com.hk/mot).
 > 3. **HND TOURIST PASMO** functionally works the same as the decommissioned `HND PASMO PASSPORT`.
@@ -120,7 +121,9 @@ A public GitHub repository containing information about public transport cards.
 | **ATL**<br>US-GA<br>Atlanta | [**breeze**](https://itsmarta.com/betterbreeze.aspx)<br>*Gen 3 (Orange)*<br>G+D Sm@rtCafé | 128 | `###`<br>- | -<br>Yes<br>- |
 | **WLG**<br>NZ-WGN<br>Wellington | [**Snapper**](https://www.snapper.co.nz/)<br>*Gen 1a*<br>NXP JCOP 31 | - | `###`<br>- | -<br>-<br>- |
 | **WLG**<br>NZ-WGN<br>Wellington | [**Snapper**](https://www.snapper.co.nz/)<br>*Gen 1b*<br>NXP Java | - | `###`<br>- | -<br>-<br>- |
+
 > [!NOTE]
+> 
 > 1. **AMS OV-pas** in English is `Public Transort Pass`.
 > 2. **AMS OV-pas** allows commuters to personalise their card with a 44-character message spread across two 22-character lines.
 > 3. **ATL breeze** *Gen 3 Orange* also includes an ISO/IEC 7816-4 contact chip.
@@ -147,6 +150,7 @@ A public GitHub repository containing information about public transport cards.
 | **ZAG**<br>HR-21<br>Zagreb | [**Vrijednosna Karta**](https://www.zet.hr/tickets-and-fares/stored-value-card-and-multi-day-ticket/604)<br>-<br>Classic EV1 1k | - | -<br>- | -<br>-<br>- |
 
 > [!NOTE]
+> 
 > 1. **AMS OV-chipkaart** in English is `Public Transport Chip Card`.
 > 2. **AMS OV-chipkaart** is currently used across The Netherlands and is listed under its Capital City for `PTDex` purposes.
 > 3. **AMS OV-chipkaart** has a hologram that covers the entire back of the card.
@@ -292,7 +296,7 @@ A public GitHub repository containing information about public transport cards.
 | --- | --- | --- | --- | --- |
 | **IAD**<br>US-DC<br>Washington, D.C. | [**SmarTrip**](https://smarttrip.wmata.com/Storefront)<br>-<br>Plus X 2k | - | -<br>- | -<br>-<br>- |
 | **KUL**<br>MY-14<br>Kuala Lumpur | [**Touch 'n Go**](https://www.touchngo.com.my/consumer/toll/card)<br>[*Classic*](https://www.touchngo.com.my/consumer/toll/card/classic-card)<br>Plus 4k | - | -<br>- | `MM/YY`<br>-<br>- |
-| **KUL**<br>MY-14<br>Kuala Lumpur | [**Touch 'n Go**](https://www.touchngo.com.my/consumer/toll/card)<br>[*Enhanced*](https://shop.touchngo.com.my/touch-n-go-enhanced-nfc.html)<br>Plus EV2 4k | QR | -<br>- | `MM/YY`<br>-<br>- | 
+| **KUL**<br>MY-14<br>Kuala Lumpur | [**Touch 'n Go**](https://www.touchngo.com.my/consumer/toll/card)<br>[*Enhanced*](https://shop.touchngo.com.my/touch-n-go-enhanced-nfc.html)<br>Plus EV2 4k | QR | -<br>- | `MM/YY`<br>-<br>- |
 | **MLA**<br>MT-60<br>Valletta | [**tallinja**](https://www.publictransport.com.mt/)<br>[*Adult*](https://www.publictransport.com.mt/rates-offers-local/)<br>Plus EV2 2k | 128 | -<br>- | =<br>-<br>Yes |
 | **TLL**<br>EE-784<br>Tallinn | [**Ühiskaart**](https://tallinn.pilet.ee)<br>-<br>Plus S 2k | 128<br>QR | -<br>- | -<br>-<br>- |
 | **TPE**<br>TW-TPE<br>Taipei | [**一卡通 PLUS**](https://www.i-pass.com.tw/en/Page/StandardAdult)<br>-<br>Plus EV2 2k | - | -<br>- | -<br>-<br>- |
@@ -339,7 +343,7 @@ A public GitHub repository containing information about public transport cards.
 | **GOT**<br>SE-O<br>Göteborg | [**Enkelbiljett**](https://www.vasttrafik.se/en/Tickets/single-tickets/)<br>Ultralight EV1 48b | - | -<br>- | -<br>- | -<br>- |
 | **GLA**<br>GB-GLG<br>Glasgow | [**SPT Ticket**](https://www.spt.co.uk/tickets/subway-tickets)<br>Ultralight 48b | - | -<br>- | -<br>- | -<br>- |
 | **HKG**<br>CN-HK<br>Hong Kong | [**2/3/4人行-單程票**](https://www.mtr.com.hk/en/customer/tickets/promotions_4persons.html)<br>Ultralight C | 128 | -<br>- | -<br>- | -<br>- |
-| **LAS**<br>US-NV<br>Las Vegas | [**Monorail Ticket**](https://tix.lvmonorail.com/purchase)<br>Ultralight EV1 48b | - | -<br>- | -<br>- | -<br>-
+| **LAS**<br>US-NV<br>Las Vegas | [**Monorail Ticket**](https://tix.lvmonorail.com/purchase)<br>Ultralight EV1 48b | - | -<br>- | -<br>- | -<br>- |
 | **LHR**<br>GB-LND<br>London | [**oyster**](https://tfl.gov.uk/fares/ways-to-pay/bus-and-tram-pass)<br>Classic EV1 | - | -<br>- | -<br>- | -<br>- |
 | **MNL**<br>PH-00<br>Manila | [**LRT Ticket**](https://www.lrta.gov.ph/tickets-and-fares)<br>Ultralight C | - | -<br>- | -<br>- | -<br>- |
 | **MNL**<br>PH-00<br>Manila | [**MRT Ticket**](https://www.dotrmrt3.gov.ph)<br>Ultralight C | - | -<br>- | -<br>- | -<br>- |
