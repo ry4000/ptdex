@@ -7,7 +7,7 @@ type: dataset
 authors:
   - given-names: randy
 repository-code: 'https://github.com/ry4000/ptdex/tree/main'
-url: 'https://github.com/ry4000/ptdex/'
+url: 'https://ptdex.randy.nz'
 abstract: >-
   A publicly-accessible public transport repository that
   provides basic/publicly available information about public
